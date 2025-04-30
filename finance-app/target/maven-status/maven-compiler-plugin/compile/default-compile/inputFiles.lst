@@ -1,0 +1,14 @@
+C:\Users\gideao.silva\Documents\Estudos\Java\finance-app\src\main\java\com\finance\finance_app\controller\AuthController.java
+C:\Users\gideao.silva\Documents\Estudos\Java\finance-app\src\main\java\com\finance\finance_app\controller\TransactionController.java
+C:\Users\gideao.silva\Documents\Estudos\Java\finance-app\src\main\java\com\finance\finance_app\dto\AuthRequest.java
+C:\Users\gideao.silva\Documents\Estudos\Java\finance-app\src\main\java\com\finance\finance_app\dto\AuthResponse.java
+C:\Users\gideao.silva\Documents\Estudos\Java\finance-app\src\main\java\com\finance\finance_app\FinanceAppApplication.java
+C:\Users\gideao.silva\Documents\Estudos\Java\finance-app\src\main\java\com\finance\finance_app\model\Transaction.java
+C:\Users\gideao.silva\Documents\Estudos\Java\finance-app\src\main\java\com\finance\finance_app\model\User.java
+C:\Users\gideao.silva\Documents\Estudos\Java\finance-app\src\main\java\com\finance\finance_app\repository\TransactionRepository.java
+C:\Users\gideao.silva\Documents\Estudos\Java\finance-app\src\main\java\com\finance\finance_app\repository\UserRepository.java
+C:\Users\gideao.silva\Documents\Estudos\Java\finance-app\src\main\java\com\finance\finance_app\security\JwtFilter.java
+C:\Users\gideao.silva\Documents\Estudos\Java\finance-app\src\main\java\com\finance\finance_app\security\JwtUtil.java
+C:\Users\gideao.silva\Documents\Estudos\Java\finance-app\src\main\java\com\finance\finance_app\security\SecurityConfig.java
+C:\Users\gideao.silva\Documents\Estudos\Java\finance-app\src\main\java\com\finance\finance_app\service\TransactionService.java
+C:\Users\gideao.silva\Documents\Estudos\Java\finance-app\src\main\java\com\finance\finance_app\service\UserService.java
