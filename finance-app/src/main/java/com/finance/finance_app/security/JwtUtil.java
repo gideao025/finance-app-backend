@@ -1,6 +1,7 @@
 package com.finance.finance_app.security;
 
 import io.jsonwebtoken.*;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 
 import java.util.Date;
@@ -8,8 +9,16 @@ import java.util.Date;
 @Component
 public class JwtUtil {
 
-    private final String secret = "secretkey123";
-    private final long expiration = 86400000;
+    private final String secret;
+    private final long expiration;
+
+    public JwtUtil(
+            @Value("${spring.security.jwt.secret}") String secret,
+            @Value("${spring.security.jwt.expiration-ms:86400000}") long expiration
+    ) {
+        this.secret = secret;
+        this.expiration = expiration;
+    }
 
     public String generateToken(String username) {
         return Jwts.builder()

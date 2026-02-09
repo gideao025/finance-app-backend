@@ -4,6 +4,7 @@ import com.finance.finance_app.dto.AuthRequest;
 import com.finance.finance_app.dto.AuthResponse;
 import com.finance.finance_app.security.JwtUtil;
 import com.finance.finance_app.service.UserService;
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.authentication.*;
 import org.springframework.web.bind.annotation.*;
@@ -18,7 +19,7 @@ public class AuthController {
     private final UserService userService;
 
     @PostMapping("/login")
-    public AuthResponse login(@RequestBody AuthRequest request) {
+    public AuthResponse login(@Valid @RequestBody AuthRequest request) {
         var auth = new UsernamePasswordAuthenticationToken(request.getUsername(), request.getPassword());
         authManager.authenticate(auth);
         String token = jwtUtil.generateToken(request.getUsername());
@@ -26,7 +27,7 @@ public class AuthController {
     }
 
     @PostMapping("/register")
-    public void register(@RequestBody AuthRequest request) {
+    public void register(@Valid @RequestBody AuthRequest request) {
         userService.register(request.getUsername(), request.getPassword(), "USER");
     }
 }
